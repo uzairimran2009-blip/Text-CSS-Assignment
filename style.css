@@ -1,0 +1,38 @@
+*{
+    margin-left: 10px;
+}
+h1{
+    margin: 0;
+    margin-top: 20px;
+    color: #175e7a;
+}
+#note{
+    color: rgb(45, 124, 155);
+    margin: 0;
+    margin-top: 10px;
+}
+#that{
+    margin: 0;
+    margin-top: 10px;
+    font-weight: bold;
+}
+#form{
+    margin: 0;
+    margin-top: 10px;
+    color: rgb(45, 124, 155);
+}
+h2{
+    margin: 0;
+    margin-top: 10px;
+    color: rgb(45, 124, 155);
+}
+#wast{
+    margin: 0;
+    margin-top: 10px;
+    text-align: right;
+    font-style: italic;
+}
+p{
+    margin: 0;
+    margin-top: 10px;   
+}
